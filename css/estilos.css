@@ -1,0 +1,404 @@
+
+/* =========================================
+   1. VARIABLES Y CONFIGURACIÓN GENERAL
+========================================= */
+
+:root {
+    --verde-oscuro: #244C3A;
+    --verde: #78A889;
+    --verde-claro: #E8F0E9;
+    --crema: #F6F4EC;
+    --beige: #E6B98A;
+    --blanco: #FFFFFF;
+    --texto: #333333;
+    --gris: #666666;
+    --sombra: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Elimina márgenes y rellenos predeterminados */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configuración general de la página */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--crema);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================
+   2. CABECERA Y NAVEGACIÓN
+========================================= */
+
+header {
+    background-color: var(--blanco);
+    box-shadow: var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .contenedor {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--verde-oscuro);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    font-weight: bold;
+    color: var(--texto);
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--verde);
+}
+
+
+/* =========================================
+   3. SECCIÓN PRINCIPAL - INICIO
+========================================= */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        var(--verde-oscuro),
+        var(--verde)
+    );
+
+    color: var(--blanco);
+    padding: 110px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    max-width: 850px;
+    margin: 0 auto 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+
+/* =========================================
+   4. BOTONES
+========================================= */
+
+.boton {
+    display: inline-block;
+    background-color: var(--beige);
+    color: var(--verde-oscuro);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: var(--blanco);
+    transform: translateY(-3px);
+    box-shadow: var(--sombra);
+}
+
+.boton:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--beige);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   5. SECCIONES GENERALES
+========================================= */
+
+.seccion {
+    padding: 80px 0;
+}
+
+.seccion h2 {
+    color: var(--verde-oscuro);
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    text-align: center;
+    color: var(--gris);
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+
+/* =========================================
+   6. TARJETAS DE SERVICIOS
+========================================= */
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+}
+
+.tarjeta h3 {
+    color: var(--verde-oscuro);
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+}
+
+.tarjeta p {
+    color: var(--gris);
+}
+
+
+/* =========================================
+   7. SECCIÓN SOBRE NOSOTROS
+========================================= */
+
+.nosotros {
+    background-color: var(--verde-claro);
+    text-align: center;
+}
+
+.nosotros p {
+    max-width: 750px;
+    margin: 15px auto;
+    font-size: 1.05rem;
+}
+
+
+/* =========================================
+   8. FORMULARIO DE CITAS
+========================================= */
+
+#formulario-cita {
+    background-color: var(--blanco);
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    font-weight: bold;
+    color: var(--verde-oscuro);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: var(--blanco);
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: 2px solid var(--verde);
+    border-color: var(--verde);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+/* El mensaje ocupa toda la anchura del formulario */
+
+#formulario-cita .campo:last-of-type {
+    grid-column: 1 / -1;
+}
+
+#formulario-cita .boton {
+    justify-self: start;
+}
+
+#mensaje-formulario {
+    grid-column: 1 / -1;
+    font-weight: bold;
+    color: var(--verde-oscuro);
+}
+
+
+/* =========================================
+   9. SECCIÓN DE CONTACTO
+========================================= */
+
+.contacto {
+    background-color: var(--verde-claro);
+    text-align: center;
+}
+
+.contacto p {
+    margin: 12px 0;
+}
+
+.nota {
+    font-size: 0.85rem;
+    color: var(--gris);
+}
+
+
+/* =========================================
+   10. PIE DE PÁGINA
+========================================= */
+
+footer {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+
+/* =========================================
+   11. DISEÑO RESPONSIVE
+========================================= */
+
+/* Tablets y pantallas medianas */
+
+@media (max-width: 768px) {
+
+    header .contenedor {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .hero {
+        padding: 80px 0;
+    }
+
+    .servicios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion {
+        padding: 60px 0;
+    }
+}
+
+
+/* Móviles */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .seccion h2 {
+        font-size: 1.8rem;
+    }
+
+    #formulario-cita {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    #formulario-cita .campo:last-of-type,
+    #mensaje-formulario {
+        grid-column: 1;
+    }
+
+    #formulario-cita .boton {
+        width: 100%;
+    }
+}
