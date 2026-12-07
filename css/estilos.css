@@ -402,3 +402,23 @@ footer p {
         width: 100%;
     }
 }
+
+/* Horario de atención */
+
+.horario {
+    background-color: var(--blanco);
+    max-width: 500px;
+    margin: 30px auto 0;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+}
+
+.horario h3 {
+    color: var(--verde-oscuro);
+    margin-bottom: 15px;
+}
+
+.horario p {
+    margin: 8px 0;
+}
