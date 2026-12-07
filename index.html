@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Pet Daw, clínica veterinaria dedicada al cuidado y bienestar de tus mascotas.">
+
+    <title>Pet Daw | Clínica Veterinaria</title>
+
+    <!-- Conexión con nuestra hoja de estilos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- CABECERA Y MENÚ DE NAVEGACIÓN -->
+    <header>
+        <div class="contenedor">
+            <a href="#inicio" class="logo">🐾 Pet Daw</a>
+
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#citas">Pedir cita</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN DE INICIO -->
+        <section id="inicio" class="hero">
+            <div class="contenedor">
+                <h1>El bienestar de tu mascota es nuestra prioridad</h1>
+
+                <p>
+                    En Pet Daw cuidamos de tus mejores amigos
+                    con profesionalidad, cariño y dedicación.
+                </p>
+
+                <a href="#citas" class="boton">Solicitar una cita</a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE SERVICIOS -->
+        <section id="servicios" class="seccion">
+            <div class="contenedor">
+
+                <h2>Nuestros servicios</h2>
+
+                <p class="descripcion">
+                    Ofrecemos diferentes servicios para garantizar
+                    la salud y felicidad de tu mascota.
+                </p>
+
+                <div class="servicios-grid">
+
+                    <article class="tarjeta">
+                        <h3>🩺 Consultas veterinarias</h3>
+                        <p>
+                            Revisiones generales, diagnósticos
+                            y seguimiento de la salud.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h3>💉 Vacunación</h3>
+                        <p>
+                            Programas de vacunación y prevención
+                            de enfermedades.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h3>✂️ Peluquería</h3>
+                        <p>
+                            Higiene, baño y cuidado estético
+                            para tu mascota.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h3>🐕 Cuidado preventivo</h3>
+                        <p>
+                            Consejos y revisiones para mantener
+                            una vida saludable.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SOBRE NOSOTROS -->
+        <section id="nosotros" class="seccion nosotros">
+            <div class="contenedor">
+
+                <h2>¿Quiénes somos?</h2>
+
+                <p>
+                    Pet Daw es una clínica veterinaria ficticia
+                    creada para ofrecer un espacio de atención
+                    y cuidado para todo tipo de mascotas.
+                </p>
+
+                <p>
+                    Nuestro objetivo es proporcionar una atención
+                    cercana, responsable y de calidad.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE SOLICITUD DE CITAS -->
+        <section id="citas" class="seccion">
+            <div class="contenedor">
+
+                <h2>Solicita una cita</h2>
+
+                <p class="descripcion">
+                    Rellena el siguiente formulario para solicitar
+                    una cita para tu mascota.
+                </p>
+
+                <form id="formulario-cita">
+
+                    <!-- Datos del propietario -->
+                    <div class="campo">
+                        <label for="nombre">Nombre del propietario</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Introduce tu nombre"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ejemplo@correo.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input
+                            type="tel"
+                            id="telefono"
+                            name="telefono"
+                            placeholder="600 000 000"
+                            required
+                        >
+                    </div>
+
+                    <!-- Datos de la mascota -->
+                    <div class="campo">
+                        <label for="mascota">Nombre de la mascota</label>
+                        <input
+                            type="text"
+                            id="mascota"
+                            name="mascota"
+                            placeholder="Nombre de tu mascota"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipo-animal">Tipo de animal</label>
+
+                        <select id="tipo-animal" name="tipo-animal" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="perro">Perro</option>
+                            <option value="gato">Gato</option>
+                            <option value="ave">Ave</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <!-- Servicio y fecha -->
+                    <div class="campo">
+                        <label for="servicio">Servicio solicitado</label>
+
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="consulta">Consulta veterinaria</option>
+                            <option value="vacunacion">Vacunación</option>
+                            <option value="peluqueria">Peluquería</option>
+                            <option value="preventivo">Cuidado preventivo</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="fecha">Fecha deseada</label>
+                        <input
+                            type="date"
+                            id="fecha"
+                            name="fecha"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Información adicional</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="4"
+                            placeholder="Cuéntanos algo más sobre tu mascota..."
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="boton">
+                        Enviar solicitud
+                    </button>
+
+                    <!-- Aquí mostraremos la respuesta de JavaScript -->
+                    <p id="mensaje-formulario" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section id="contacto" class="seccion contacto">
+            <div class="contenedor">
+
+                <h2>Contacta con nosotros</h2>
+
+                <p>📍 Dirección: Calle de los Animales, 12, A Coruña</p>
+
+                <p>📞 Teléfono: 981 000 000</p>
+
+                <p>✉️ Email: info@petdaw.example</p>
+
+                <p class="nota">
+                    Datos de contacto ficticios para este proyecto educativo.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="contenedor">
+            <p>&copy; 2026 Pet Daw. Proyecto educativo.</p>
+            <p>Desarrollado con HTML5, CSS3 y JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- Conexión con nuestro archivo JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
